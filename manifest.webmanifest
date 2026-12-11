@@ -1,0 +1,17 @@
+{
+  "name": "Teman Belajar · Area of Flat Shapes",
+  "short_name": "Teman Belajar",
+  "description": "Interactive Grade 5 maths book: Area of Flat Shapes / Luas Bangun Datar. Works offline once saved.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#22306B",
+  "theme_color": "#22306B",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
