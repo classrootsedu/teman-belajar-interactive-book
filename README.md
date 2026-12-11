@@ -2,7 +2,7 @@
 
 Interactive Grade 5 maths book (*Luas Bangun Datar*), packaged as an installable web app that works **fully offline** once saved.
 
-**Open:** https://classrootsedu.github.io/teman-belajar-personalised-app/
+**Open:** https://classrootsedu.github.io/teman-belajar-interactive-book/
 
 ## Put it on a tablet / phone (needs internet once, ~333 MB)
 
